@@ -7,18 +7,11 @@
   // ── Left navigation ──
   var side = el("side");
   function fades() { side.classList.toggle("can-up", side.scrollTop > 2); side.classList.toggle("can-down", side.scrollTop + side.clientHeight < side.scrollHeight - 2); }
-  function placeMarker() {
-    var a = el("nav").querySelector("a.on"), ind = el("ind");
-    if (!a || !a.offsetParent) return;
-    ind.style.opacity = 1; ind.style.height = a.offsetHeight + "px";
-    ind.style.transform = "translateY(" + (a.getBoundingClientRect().top - el("navwrap").getBoundingClientRect().top) + "px)";
-    fades();
-  }
-  function showCurrent() { var a = el("nav").querySelector("a.on"); if (a) side.scrollTop = Math.max(0, a.getBoundingClientRect().top - side.getBoundingClientRect().top + side.scrollTop - side.clientHeight / 2); placeMarker(); }
+  function showCurrent() { var a = el("nav").querySelector("a.on"); if (a) side.scrollTop = Math.max(0, a.getBoundingClientRect().top - side.getBoundingClientRect().top + side.scrollTop - side.clientHeight / 2); fades(); }
   side.addEventListener("scroll", fades, { passive: true });
-  window.addEventListener("resize", placeMarker);
-  showCurrent();
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(placeMarker);
+  window.addEventListener("resize", fades);
+  fades();
+  requestAnimationFrame(function () { requestAnimationFrame(function () { side.classList.add("ready"); }); });
   function setMenu(open) { side.classList.toggle("open", open); el("menu-btn").setAttribute("aria-expanded", open); if (open) showCurrent(); }
   el("menu-btn").addEventListener("click", function () { setMenu(!side.classList.contains("open")); });
 
@@ -33,12 +26,11 @@
   spy();
   links.forEach(function (a) { a.addEventListener("click", function () { setMenu(false); }); });
 
-  // ── Theme: follow the system, light, dark ──
-  var root = document.documentElement, THEMES = ["auto", "light", "dark"];
+  // ── Theme: same button as the home page ──
+  var root = document.documentElement;
   el("theme-btn").addEventListener("click", function () {
-    var next = THEMES[(THEMES.indexOf(root.getAttribute("data-theme") || "auto") + 1) % 3];
-    if (next === "auto") root.removeAttribute("data-theme"); else root.setAttribute("data-theme", next);
-    this.title = "Theme: " + next;
+    var now = root.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"), next = now === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
     try { localStorage.setItem("think-theme", next); } catch (e) { /* private window: resets next visit */ }
   });
 
