@@ -112,7 +112,6 @@ h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 4vw, 2.
 .join { text-align: center; }
 .join form { display: flex; gap: 12px; max-width: 30rem; margin: 0 auto; }
 .join input { flex: 1; min-width: 0; height: 44px; padding: 0 16px; border: 1px solid var(--hair-2); border-radius: 9px; background: transparent; color: var(--ink); font: 16px var(--quattro); } .join input::placeholder { color: var(--ink-3); }
-.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-top: clamp(80px, 10vw, 136px); padding-top: 20px; padding-bottom: 40px; font-size: 14px; color: var(--ink-3); } .foot span + span a { margin-left: 18px; }
 @media (max-width: 640px) { .join form { flex-direction: column; } .join input { flex: none; } .join .btn { justify-content: center; } }
 
 /* ══ Think, in miniature. Real tokens; theme classes recolor only. ══ */
@@ -576,7 +575,11 @@ h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 4vw, 2.
     <p class="when">You confirm on Substack. New versions are announced there too. Unsubscribe at any time.</p>
   </section>
 </main>
-<footer class="foot col"><span>Think 1, © 2026</span><span><a href="docs/index.html">Docs</a><a href="docs/licence.html">Licence</a><a href="mailto:a3h1nt@gmail.com">a3h1nt@gmail.com</a></span></footer>
+<footer class="site-foot"><div class="in">
+  <div class="who"><a class="brand" href="index.html">Think 1</a><p>Think takes care of everything. <em>Except the thinking.</em></p></div>
+  <nav aria-label="Footer"><a href="docs/index.html">Docs</a><a href="https://thinkone.substack.com/">Updates</a><a href="docs/licence.html">Licence</a></nav>
+  <p class="copy">&copy; 2026 A3h1nt. All rights reserved.</p>
+</div></footer>
 
 <script>
 (function () {
