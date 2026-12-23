@@ -30,7 +30,9 @@
 .when { margin: 18px 0 0; font-size: 14.5px; color: var(--ink-3); }
 .demo { max-width: 1364px; margin: 0 auto; padding: clamp(80px, 10vw, 136px) 22px 0; } .demo h2 { text-align: center; margin-bottom: 36px; }
 #try { display: block; scroll-margin-top: 78px; }
-.stage { position: relative; margin: 0 auto; overflow: hidden; scrollbar-width: none; border-radius: 12px; box-shadow: 0 0 0 1px var(--hair-2), 0 24px 60px -28px rgba(0,0,0,.4); }
+.stage { position: relative; margin: 0 auto; overflow: hidden; scrollbar-width: none; overscroll-behavior-x: contain; border-radius: 12px; box-shadow: 0 0 0 1px var(--hair-2), 0 24px 60px -28px rgba(0,0,0,.4); }
+/* Takes the size of the shrunken app and clips to it, so a phone cannot swipe past its edge into blank space. */
+.stage-fit { overflow: hidden; }
 .stage-inner { width: 1320px; height: 900px; transform-origin: top left; }
 .frame { width: 1320px; height: 900px; overflow: hidden; }
 .demo p { margin: 14px 0 0; font-size: 13.5px; color: var(--ink-3); text-align: center; }
@@ -433,7 +435,7 @@ h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 4vw, 2.
 
   <div class="demo">
     <h2>Now try it yourself.</h2>
-    <span id="try"></span><div class="stage" id="stage">
+    <span id="try"></span><div class="stage" id="stage"><div class="stage-fit" id="stageFit">
       <div class="stage-inner" id="stageInner">
         <div class="frame">
 <div class="tk" id="tk">
@@ -550,7 +552,7 @@ h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 4vw, 2.
 </div>
         </div>
       </div>
-    </div>
+    </div></div>
     <p>A small working copy of the dashboard, with made-up notes. Click around, or change its theme with the gear.</p>
   </div>
 
@@ -884,7 +886,7 @@ h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 4vw, 2.
     $('stage').style.maxWidth = (1320 * scale) + 'px';
     $('stage').style.overflowX = w < 1320 * scale - 1 ? 'auto' : 'hidden'; // swipe only where it cannot fit
     $('stageInner').style.transform = 'scale(' + scale + ')';
-    $('stage').style.height = (900 * scale) + 'px';
+    $('stageFit').style.width = Math.floor(1320 * scale) + 'px'; $('stage').style.height = $('stageFit').style.height = Math.floor(900 * scale) + 'px';
   }
   window.addEventListener('resize', fit);
   drawPlate(); fit();
