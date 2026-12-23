@@ -95,6 +95,7 @@ th { font-family: var(--mono); font-size: 11px; font-weight: 400; letter-spacing
 .pager a:hover { border-color: var(--ink); transform: translateY(-2px); }
 .pager a .mono { display: block; margin-bottom: 2px; }
 .pager .next { text-align: right; grid-column: 2; }
+form[data-signup][hidden] { display: none !important; } .signup-note { margin: 14px auto 0 !important; color: var(--ink); } .signup-note:empty { display: none; }
 /* One footer on every page. Sticky at 100vh keeps it at the bottom of the window when a page is short. */
 body { min-height: 100vh; }
 .site-foot { position: sticky; top: 100vh; margin-top: clamp(64px, 8vw, 110px); border-top: 1px solid var(--hair); background: var(--paper); font-size: 14.5px; color: var(--ink-3); }

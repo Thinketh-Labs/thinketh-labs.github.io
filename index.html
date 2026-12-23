@@ -568,11 +568,11 @@ h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 4vw, 2.
 
   <section class="col join" id="notify">
     <h2>Think 1 arrives on 4 January 2027.</h2>
-    <form action="https://thinkone.substack.com/subscribe" method="get" target="_blank">
-      <input id="email" name="email" type="email" placeholder="you@example.com" aria-label="Your email" required autocomplete="email">
+    <form data-signup action="https://app.kit.com/forms/10375994/subscriptions" method="post">
+      <input id="email" name="email_address" type="email" placeholder="you@example.com" aria-label="Your email" required autocomplete="email">
       <button class="btn main" type="submit">Email me</button>
     </form>
-    <p class="when">You confirm on Substack. New versions are announced there too. Unsubscribe at any time.</p>
+    <p class="when">You will hear about new versions too. Unsubscribe at any time.</p>
   </section>
 </main>
 <footer class="site-foot"><div class="in">
@@ -914,5 +914,6 @@ h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 4vw, 2.
   })();
 })();
 </script>
+<script src="docs/assets/signup.js"></script>
 </body>
 </html>
