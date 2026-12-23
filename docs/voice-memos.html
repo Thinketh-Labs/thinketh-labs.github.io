@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice memos – Think 1 Docs</title>
+<meta name="description" content="Record a thought, and read it later.">
+<link rel="canonical" href="https://thinkone.dev/docs/voice-memos.html">
+<meta property="og:title" content="Voice memos – Think 1 Docs"><meta property="og:description" content="Record a thought, and read it later."><meta property="og:url" content="https://thinkone.dev/docs/voice-memos.html"><meta property="og:type" content="article"><meta property="og:image" content="https://thinkone.dev/docs/img/window.webp">
+<link rel="icon" href="https://thinkone.dev/icons/icon-512.png">
+<script>try{var t=localStorage.getItem("think-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/docs.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="topbar">
+  <button class="btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="side">Menu</button>
+  <a class="brand" href="index.html">Think 1 <span class="mono">Docs</span></a>
+  <span class="spacer"></span>
+  <a class="top-link" href="../index.html">Home</a>
+  <a class="top-link" href="https://thinkone.substack.com/">Newsletter</a>
+  <button class="btn" id="search-btn" type="button" aria-label="Search the docs"><span class="lbl">Search</span> <kbd>Ctrl K</kbd></button>
+  <button class="btn" id="theme-btn" type="button" aria-label="Change theme">&#9680;</button>
+</header>
+<div class="shell">
+  <aside class="side" id="side" aria-label="Documentation"><div class="navwrap" id="navwrap"><div class="ind" id="ind"></div><nav class="nav" id="nav"><section class="grp"><div class="grp-h mono">Getting started</div><div class="kids"><a href="index.html">Welcome</a><a href="install.html">Install</a><a href="five-minute-tour.html">Five-minute tour</a><a href="how-it-fits-together.html">How it fits together</a><a href="your-library.html">Your library</a><a href="window-and-layout.html">Window and layout</a><a href="dashboard.html">Dashboard</a></div></section><section class="grp"><div class="grp-h mono">Modes</div><div class="kids"><a href="modes-overview.html">Modes overview</a><a href="deep-work.html">Deep Work</a><a href="todo-list.html">Todo List</a><a href="journal.html">Journal</a><a href="dump.html">Dump</a><a href="calendar.html">Calendar</a><a href="archive.html">Archive</a></div></section><section class="grp"><div class="grp-h mono">Writing</div><div class="kids"><a href="editor-and-toolbar.html">Editor and toolbar</a><a href="markdown-reference.html">Markdown reference</a><a href="slash-menu.html">Slash menu</a><a href="tables.html">Tables</a><a href="code-blocks.html">Code blocks</a><a href="images.html">Images</a><a href="links-and-link-previews.html">Links and link previews</a><a href="wikilinks-and-backlinks.html">Wikilinks and backlinks</a><a href="originality.html">Originality</a><a href="keyboard-shortcuts.html">Keyboard shortcuts</a><a href="autosave-and-recovery.html">Autosave and recovery</a><a href="reformat-document.html">Reformat Document</a><a href="export-to-pdf.html">Export to PDF</a></div></section><section class="grp"><div class="grp-h mono">Organizing</div><div class="kids"><a href="tags.html">Tags</a><a href="labels.html">Labels</a><a href="rules-overview.html">Rules overview</a><a href="rule-conditions.html">Rule conditions</a><a href="rule-actions.html">Rule actions</a><a href="preview-and-run-now.html">Preview and Run now</a><a href="rule-examples.html">Rule examples</a><a href="pins.html">Pins</a><a href="tabs.html">Tabs</a><a href="tab-groups.html">Tab groups</a><a href="note-menu.html">Note menu</a><a href="select-several-notes.html">Select several notes</a><a href="note-lifecycle.html">Note lifecycle</a></div></section><section class="grp"><div class="grp-h mono">Finding things</div><div class="kids"><a href="search.html">Search</a><a href="command-palette.html">Command palette</a></div></section><section class="grp"><div class="grp-h mono">Import</div><div class="kids"><a href="import-overview.html">Import overview</a><a href="import-sources.html">Import sources</a><a href="links-and-attachments.html">Links and attachments</a><a href="undo-and-recovery.html">Undo and recovery</a></div></section><section class="grp"><div class="grp-h mono">Tools</div><div class="kids"><a href="node-connect.html">Node Connect</a><a href="whiteboard.html">Whiteboard</a><a href="voice-memos.html" class="on" aria-current="page">Voice memos</a><div class="sub" id="toc" aria-label="On this page"><a href="#s-record">Record</a><a href="#s-turn-speech-into-text">Turn speech into text</a></div></div></section><section class="grp"><div class="grp-h mono">AI</div><div class="kids"><a href="what-ai-does.html">What AI does</a><a href="summaries.html">Summaries</a><a href="connect-a-model.html">Connect a model</a><a href="providers.html">Providers</a><a href="model-errors.html">Model errors</a></div></section><section class="grp"><div class="grp-h mono">Customizing</div><div class="kids"><a href="themes.html">Themes</a><a href="accent-fonts-and-ui-modes.html">Accent, fonts and UI modes</a><a href="notifications-and-reminders.html">Notifications and reminders</a><a href="settings-reference.html">Settings reference</a></div></section><section class="grp"><div class="grp-h mono">Privacy</div><div class="kids"><a href="privacy-and-data.html">Privacy and data</a><a href="permissions-and-access.html">Permissions and access</a></div></section><section class="grp"><div class="grp-h mono">Help</div><div class="kids"><a href="troubleshooting-and-faq.html">Troubleshooting and FAQ</a><a href="updates-and-bug-reports.html">Updates and bug reports</a><a href="licence.html">Licence</a></div></section></nav></div></aside>
+  <main id="main">
+<div class="crumb mono">Tools</div>
+<h1>Voice memos</h1>
+<p class="lede">Record a thought, and read it later.</p>
+<article id="art">
+<p>A voice memo is a recording kept with a note. Use it when talking is faster than typing. Think 1 can also turn the recording into text on your own computer, which you can read or add to the note.</p>
+<figure class="shot" style="max-width:min(1600px, 1040px)"><button type="button" class="lt" aria-label="Enlarge: Voice memos with their transcripts."><img src="img/voice.webp" alt="Voice memos with their transcripts." width="1600" height="1016" loading="lazy" decoding="async"></button><button type="button" class="dk" aria-label="Enlarge: Voice memos with their transcripts."><img src="img/voice-dark.webp" alt="Voice memos with their transcripts." width="1600" height="1016" loading="lazy" decoding="async"></button><figcaption>Voice memos with their transcripts.</figcaption></figure>
+<h2 id="s-record">Record</h2>
+<p>Open the side panel, choose <strong>Voice</strong> and select <strong>Record</strong>. The memo is saved with the note while you speak, so a crash does not lose it. Recording needs no internet connection.</p>
+<figure class="shot" style="max-width:min(1600px, 1040px)"><button type="button" class="lt" aria-label="Enlarge: Recording a memo."><img src="img/voice-recording.webp" alt="Recording a memo." width="1600" height="1016" loading="lazy" decoding="async"></button><button type="button" class="dk" aria-label="Enlarge: Recording a memo."><img src="img/voice-recording-dark.webp" alt="Recording a memo." width="1600" height="1016" loading="lazy" decoding="async"></button><figcaption>Recording a memo.</figcaption></figure>
+<p>Select the button again to stop. The memo appears at the top of the list.</p>
+<figure class="shot" style="max-width:min(1600px, 1040px)"><button type="button" class="lt" aria-label="Enlarge: The new memo."><img src="img/voice-recorded.webp" alt="The new memo." width="1600" height="1016" loading="lazy" decoding="async"></button><button type="button" class="dk" aria-label="Enlarge: The new memo."><img src="img/voice-recorded-dark.webp" alt="The new memo." width="1600" height="1016" loading="lazy" decoding="async"></button><figcaption>The new memo.</figcaption></figure>
+<p>Select a memo&#39;s name to rename it. Select the waveform to jump to that point.</p>
+<h2 id="s-turn-speech-into-text">Turn speech into text</h2>
+<p>Transcription runs on your computer, and your recordings are never uploaded. Download a voice model once in <strong>Settings → Voice</strong>.</p>
+<figure class="shot" style="max-width:min(1060px, 1040px)"><button type="button" class="lt" aria-label="Enlarge: Voice models."><img src="img/settings-voice.webp" alt="Voice models." width="1060" height="826" loading="lazy" decoding="async"></button><button type="button" class="dk" aria-label="Enlarge: Voice models."><img src="img/settings-voice-dark.webp" alt="Voice models." width="1060" height="826" loading="lazy" decoding="async"></button><figcaption>Voice models.</figcaption></figure>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Size</th>
+<th>Choose it for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Whisper base</td>
+<td>About 76 MB</td>
+<td>Speed and clear speech</td>
+</tr>
+<tr>
+<td>Whisper small</td>
+<td>About 240 MB</td>
+<td>Accents and other languages</td>
+</tr>
+</tbody></table></div>
+<p>Memos you recorded earlier are transcribed once a model is ready. Select <strong>Insert into note</strong> to add the text to your note, or <strong>Re-transcribe</strong> to try again.</p>
+</article>
+<nav class="pager" aria-label="Previous and next page"><a href="whiteboard.html"><span class="mono">Previous</span>Whiteboard</a><a class="next" href="what-ai-does.html"><span class="mono">Next</span>What AI does</a></nav>
+<footer class="note mono">&copy; 2026 A3h1nt. All rights reserved.</footer>
+  </main>
+</div>
+<div class="pal" id="pal" aria-hidden="true"><div class="pal-scrim" id="pal-scrim"></div><div class="pal-card" id="pal-card" role="dialog" aria-modal="true" aria-label="Search the docs">
+  <input id="pal-q" type="text" placeholder="Search the docs" autocomplete="off" spellcheck="false" aria-label="Search the docs"><ul id="pal-list" role="listbox"></ul>
+  <div class="foot mono"><span><kbd>&uarr;</kbd> <kbd>&darr;</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+</div></div>
+<dialog class="zoom" id="zoom"><img alt=""></dialog>
+<script src="assets/search-index.js" defer></script>
+<script src="assets/docs.js" defer></script>
+</body>
+</html>

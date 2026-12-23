@@ -1,0 +1,7 @@
+# thinkone.dev - static site: one product page, and the docs in /docs/.
+# Everything here is public marketing copy; nothing to keep out of the index.
+User-agent: *
+Allow: /
+
+Sitemap: https://thinkone.dev/sitemap.xml
+Sitemap: https://thinkone.dev/docs/sitemap.xml
