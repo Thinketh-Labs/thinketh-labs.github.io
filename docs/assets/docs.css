@@ -103,8 +103,9 @@ body { min-height: 100vh; }
 .site-foot .brand { font: 400 1.5rem/1.2 var(--serif); letter-spacing: -.02em; color: var(--ink); text-decoration: none; }
 .site-foot p { margin: 0; } .site-foot .who p { margin-top: 6px; color: var(--ink-2); }
 .site-foot nav { display: flex; flex-wrap: wrap; gap: 4px 24px; } .site-foot nav a { padding: 6px 0; color: var(--ink-2); text-decoration: none; } .site-foot nav a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
-.site-foot .copy { grid-column: 1 / -1; font-size: 13px; }
-@media (max-width: 760px) { .site-foot .in { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 30px 22px 28px; } .site-foot nav a { padding: 10px 0; } }
+.site-foot .copy { align-self: center; font-size: 13px; }
+.site-foot .social { display: flex; gap: 4px; justify-self: end; margin-right: -12px; } .site-foot .social a { display: grid; place-items: center; width: 44px; height: 44px; color: var(--ink-3); } .site-foot .social a:hover { color: var(--ink); } .site-foot .social svg { width: 20px; height: 20px; fill: currentColor; }
+@media (max-width: 760px) { .site-foot .in { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 30px 22px 28px; } .site-foot nav a { padding: 10px 0; } .site-foot .social { justify-self: start; margin: 0 0 0 -12px; order: 1; } .site-foot .copy { order: 2; } }
 
 
 /* Command palette: grows from the Search button, leaves along the same path. */
